@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Un cielo para Alejandro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="space"></canvas>
+
+  <main class="app">
+    <section class="card intro active" id="intro">
+      <p class="eyebrow">20/06/23</p>
+      <h1>Un cielo guardado para Alejandro</h1>
+      <p>Hay fechas que no se olvidan, porque desde ese día algo empezó a brillar diferente.</p>
+      <button id="startBtn">Comenzar ✨</button>
+    </section>
+
+    <section class="card hidden" id="messageOne">
+      <h2>Una pequeña sorpresa</h2>
+      <p>Este detalle no intenta explicar todo lo bonito que significa esa fecha, pero sí intenta recordarlo de una forma especial.</p>
+      <button class="nextBtn">Ver el cielo</button>
+    </section>
+
+    <section class="sky-stage hidden" id="skyStage">
+      <div class="top-text">
+        <p class="eyebrow">Constelación especial</p>
+        <h2>Alejandro</h2>
+        <p>Las estrellas también saben escribir los nombres que importan.</p>
+      </div>
+
+      <canvas id="constellation"></canvas>
+
+      <div class="bottom-date">
+        <span>20 / 06 / 23</span>
+      </div>
+
+      <button id="finalBtn">Última sorpresa</button>
+    </section>
+
+    <section class="card final hidden" id="finalCard">
+      <div class="heart">❤</div>
+      <h2>Para Alejandro</h2>
+      <p>Porque desde aquel 20/06/23, el cielo tiene una razón más para verse bonito.</p>
+      <p class="soft">Y aunque pasen los días, hay momentos que siguen brillando como si hubieran pasado ayer.</p>
+      <button id="restartBtn">Volver a ver</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
